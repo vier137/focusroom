@@ -39,10 +39,11 @@ export default function HomePage() {
         )}
       </section>
 
-      <section aria-label="Ringkasan hari ini" className="grid-3">
+      <section aria-label="Ringkasan hari ini" className="grid-4">
         <StatCard label="Menit fokus" value={stats.todayMin} unit="menit" hint={`Target ${settings.dailyGoalMin} menit`} />
         <StatCard label="Sesi selesai" value={stats.todayCompleted} unit="sesi" hint="Hari ini" />
         <StatCard label="Produktif" value={`${stats.productivePct}%`} hint="Menit fokus dibanding target harian" />
+        <StatCard label="Streak" value={stats.streak} unit="hari" hint="Hari berturut-turut" />
       </section>
 
       <div className="grid-2">
